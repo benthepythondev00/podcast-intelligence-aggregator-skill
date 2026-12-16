@@ -1,0 +1,8 @@
+{
+  "mode": "search",
+  "searchQuery": "technology",
+  "country": "US",
+  "maxResults": 3,
+  "includeEpisodes": true,
+  "maxEpisodesPerPodcast": 5
+}

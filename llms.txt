@@ -1,0 +1,31 @@
+# Podcast Intelligence Agent Skill
+
+> Portable SKILL.md skill for searching Apple Podcasts (iTunes) and parsing RSS feeds into structured podcast rows with show metadata, genres, artwork, episode lists, durations and audio enclosure URLs through the Podcast Intelligence Aggregator Apify Actor.
+
+## Install
+
+- Command: `npx skills add benthepythondev00/podcast-intelligence-aggregator-skill --skill podcast-intelligence -y`
+- Skill file: https://raw.githubusercontent.com/benthepythondev00/podcast-intelligence-aggregator-skill/main/skills/podcast-intelligence/SKILL.md
+- Live Actor: https://apify.com/benthepythondev/podcast-intelligence-aggregator
+- MCP endpoint: https://mcp.apify.com/?tools=benthepythondev/podcast-intelligence-aggregator
+
+## What it does
+
+- Modes: `search` (iTunes keyword), `lookup_ids` (1-20 Apple Podcasts IDs) and `direct_urls` (1-10 RSS feed URLs)
+- Inputs: `searchQuery`, `country`, `language`, `genreId`, `maxResults` (1-200, default 3), `feedUrls`, `podcastIds`, `includeEpisodes` (default true), `maxEpisodesPerPodcast` (1-50, default 10)
+- Returns one JSON row per podcast: `itunes_id`, `title`, `artist`, `description`, `artwork_url`, `feed_url`, `country`, `primary_genre`, `genres`, `track_count`, `itunes_url`, `content_advisory`, `rss_data`, `total_episodes` and `episodes` with `title`, `description`, `link`, `published`, `published_parsed`, `guid`, `duration`, `enclosure`, `season`, `episode_number`, `episode_type` and `explicit`
+- Local filters in the bundled CLI: `--genre`, `--language`
+- Empty runs return one `status: "no_results"` row
+- Bundled CLI: `skills/podcast-intelligence/scripts/query_podcast.py` (standard library only, dry run supported)
+- Pricing: $0.03 per returned podcast row plus $0.00005 start event on the Apify Free plan ($0.027 Bronze, $0.0255 Silver, $0.024 Gold); cap each run with `maxTotalChargeUsd`
+
+## Reference
+
+- Actor inputs: https://raw.githubusercontent.com/benthepythondev00/podcast-intelligence-aggregator-skill/main/skills/podcast-intelligence/references/actor-inputs.md
+- Output fields: https://raw.githubusercontent.com/benthepythondev00/podcast-intelligence-aggregator-skill/main/skills/podcast-intelligence/references/output-fields.md
+- Podcast query notes: https://raw.githubusercontent.com/benthepythondev00/podcast-intelligence-aggregator-skill/main/skills/podcast-intelligence/references/podcast-queries.md
+- Repository: https://github.com/benthepythondev00/podcast-intelligence-aggregator-skill
+
+## Attribution
+
+Built by Ben (benthepythondev on Apify): https://apify.com/benthepythondev

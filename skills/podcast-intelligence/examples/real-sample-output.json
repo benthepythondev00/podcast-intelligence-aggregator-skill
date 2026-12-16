@@ -1,0 +1,224 @@
+[
+  {
+    "itunes_id": 1480583664,
+    "title": "Elon Musk Podcast",
+    "artist": "Stage Zero",
+    "description": null,
+    "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/19/1f/05/191f05c6-ee13-b197-d8e6-888dd7089040/mza_16546692845372604450.jpg/600x600bb.jpg",
+    "feed_url": "https://anchor.fm/s/da3296d4/podcast/rss",
+    "country": "USA",
+    "primary_genre": "Technology",
+    "genres": [
+      "Technology",
+      "Podcasts"
+    ],
+    "track_count": 1673,
+    "release_date": "2026-12-15T08:09:00Z",
+    "itunes_url": "https://podcasts.apple.com/us/podcast/elon-musk-podcast/id1480583664?uo=4",
+    "content_advisory": "Clean",
+    "rss_data": {
+      "title": "Elon Musk Podcast",
+      "description": "The Elon Musk Podcast takes an in-depth look into the world of the visionary entrepreneur. From SpaceX's mission to colonize Mars, to the revolutionary underground transportation network of the Boring Company, to the cutting-edge technology of Neuralink, and the game-changing innovations of Tesla, we cover it all. Stay up to date with the latest news, events and highlights from the companies led by Elon Musk.",
+      "link": "https://elonmuskpodcast.com",
+      "language": "en-us",
+      "author": "Stage Zero",
+      "image_url": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/36507485/36507485-1758724774996-01588f56f2bb.jpg",
+      "categories": [
+        "Technology"
+      ],
+      "copyright": "Stage Zero",
+      "last_updated": "Tue, 15 Dec 2026 20:39:01 GMT",
+      "episode_count": 1673,
+      "episodes": [
+        {
+          "title": "Google gambles on glasses again: What's different this time",
+          "description": "<p>After struggling with the unsuccessful launch of Google Glass a decade prior, <strong>Google</strong> has officially re-entered the smart glasses market through a collaborative lineup of <strong>Intelligent Eyewear</strong> created alongside <strong>Samsung</strong>, <strong>Warby Parker</strong>, and <strong>Gentle Monster</strong>. Powered by <strong>Android XR</strong> and the <strong>Gemini AI assistant</strong>, these new frames became available to consumers starting under $400, offering features like <strong>open-ear audio</strong>, <strong>photographic capabilities</strong>, and <strong>real-time translation</strong>. While tech reviewers and early users praised the comfortable designs and the sheer convenience of hands-free audio and AI assistance, they also reported notable drawbacks. Testers highlighted ongoing <strong>technological glitches</strong>, <strong>slow camera speeds</strong>, and widespread <strong>cultural hesitancy</strong> regarding privacy concerns around camera-equipped facial wearables in public spaces.</p>",
+          "link": "https://podcasters.spotify.com/pod/show/elon-musk-podcast/episodes/Google-gambles-on-glasses-again-Whats-different-this-time-e3u6eu5",
+          "published": "Tue, 15 Dec 2026 20:37:00 GMT",
+          "published_parsed": "2026-12-15T20:37:00",
+          "guid": "368ff615-c0ca-4eee-9d4c-b0c250f8f5c0",
+          "duration": "00:22:59",
+          "enclosure": {
+            "url": "https://traffic.megaphone.fm/APO1925898635.mp3",
+            "type": "audio/mpeg",
+            "length": "22317725"
+          },
+          "season": null,
+          "episode_number": null,
+          "episode_type": "full",
+          "explicit": null
+        },
+        {
+          "title": "Apple's 20th Anniversary iPhone Gamble",
+          "description": "<p>As <strong>Apple</strong> approaches the <strong>twentieth anniversary</strong> of its flagship smartphone, reports indicate the tech corporation is organizing its most ambitious product rollout to date. According to industry analysis, the company plans to introduce <strong>six new handsets</strong> during this milestone year, featuring potential configurations such as <strong>flat screens</strong> alongside <strong>curved, bezel-free displays</strong>. Furthermore, consumers can expect sweeping hardware refreshments across nearly the entire ecosystem, the debut of <strong>M7 processors</strong>, and completely <strong>new product categories</strong> like smart glasses. Software updates are also anticipated to emphasize <strong>multitasking improvements</strong> for larger screens, particularly tailored for upcoming operating systems. While these details remain unconfirmed rumors, the upcoming lineup suggests a transformative period ahead for <strong>consumer technology enthusiasts</strong>.</p>",
+          "link": "https://podcasters.spotify.com/pod/show/elon-musk-podcast/episodes/Apples-20th-Anniversary-iPhone-Gamble-e3u5us1",
+          "published": "Tue, 15 Dec 2026 08:09:00 GMT",
+          "published_parsed": "2026-12-15T08:09:00",
+          "guid": "5c8b1ba3-c9f7-40c7-b734-a54393631e34",
+          "duration": "00:24:46",
+          "enclosure": {
+            "url": "https://traffic.megaphone.fm/APO5877185855.mp3",
+            "type": "audio/mpeg",
+            "length": "24047347"
+          },
+          "season": null,
+          "episode_number": null,
+          "episode_type": "full",
+          "explicit": null
+        }
+      ]
+    },
+    "total_episodes": 1673,
+    "episodes": [
+      {
+        "title": "Google gambles on glasses again: What's different this time",
+        "description": "<p>After struggling with the unsuccessful launch of Google Glass a decade prior, <strong>Google</strong> has officially re-entered the smart glasses market through a collaborative lineup of <strong>Intelligent Eyewear</strong> created alongside <strong>Samsung</strong>, <strong>Warby Parker</strong>, and <strong>Gentle Monster</strong>. Powered by <strong>Android XR</strong> and the <strong>Gemini AI assistant</strong>, these new frames became available to consumers starting under $400, offering features like <strong>open-ear audio</strong>, <strong>photographic capabilities</strong>, and <strong>real-time translation</strong>. While tech reviewers and early users praised the comfortable designs and the sheer convenience of hands-free audio and AI assistance, they also reported notable drawbacks. Testers highlighted ongoing <strong>technological glitches</strong>, <strong>slow camera speeds</strong>, and widespread <strong>cultural hesitancy</strong> regarding privacy concerns around camera-equipped facial wearables in public spaces.</p>",
+        "link": "https://podcasters.spotify.com/pod/show/elon-musk-podcast/episodes/Google-gambles-on-glasses-again-Whats-different-this-time-e3u6eu5",
+        "published": "Tue, 15 Dec 2026 20:37:00 GMT",
+        "published_parsed": "2026-12-15T20:37:00",
+        "guid": "368ff615-c0ca-4eee-9d4c-b0c250f8f5c0",
+        "duration": "00:22:59",
+        "enclosure": {
+          "url": "https://traffic.megaphone.fm/APO1925898635.mp3",
+          "type": "audio/mpeg",
+          "length": "22317725"
+        },
+        "season": null,
+        "episode_number": null,
+        "episode_type": "full",
+        "explicit": null
+      },
+      {
+        "title": "Apple's 20th Anniversary iPhone Gamble",
+        "description": "<p>As <strong>Apple</strong> approaches the <strong>twentieth anniversary</strong> of its flagship smartphone, reports indicate the tech corporation is organizing its most ambitious product rollout to date. According to industry analysis, the company plans to introduce <strong>six new handsets</strong> during this milestone year, featuring potential configurations such as <strong>flat screens</strong> alongside <strong>curved, bezel-free displays</strong>. Furthermore, consumers can expect sweeping hardware refreshments across nearly the entire ecosystem, the debut of <strong>M7 processors</strong>, and completely <strong>new product categories</strong> like smart glasses. Software updates are also anticipated to emphasize <strong>multitasking improvements</strong> for larger screens, particularly tailored for upcoming operating systems. While these details remain unconfirmed rumors, the upcoming lineup suggests a transformative period ahead for <strong>consumer technology enthusiasts</strong>.</p>",
+        "link": "https://podcasters.spotify.com/pod/show/elon-musk-podcast/episodes/Apples-20th-Anniversary-iPhone-Gamble-e3u5us1",
+        "published": "Tue, 15 Dec 2026 08:09:00 GMT",
+        "published_parsed": "2026-12-15T08:09:00",
+        "guid": "5c8b1ba3-c9f7-40c7-b734-a54393631e34",
+        "duration": "00:24:46",
+        "enclosure": {
+          "url": "https://traffic.megaphone.fm/APO5877185855.mp3",
+          "type": "audio/mpeg",
+          "length": "24047347"
+        },
+        "season": null,
+        "episode_number": null,
+        "episode_type": "full",
+        "explicit": null
+      }
+    ]
+  },
+  {
+    "itunes_id": 1143630029,
+    "title": "What's New",
+    "artist": "WIRED",
+    "description": null,
+    "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b4/99/47/b4994780-1f1b-2db7-67c3-f0965550edfc/mza_12834411997527337196.jpg/600x600bb.jpg",
+    "feed_url": "https://feeds.megaphone.fm/CNE9949763468",
+    "country": "USA",
+    "primary_genre": "Technology",
+    "genres": [
+      "Technology",
+      "Podcasts",
+      "News",
+      "Tech News"
+    ],
+    "track_count": 2000,
+    "release_date": "2026-12-14T10:00:00Z",
+    "itunes_url": "https://podcasts.apple.com/us/podcast/whats-new/id1143630029?uo=4",
+    "content_advisory": "Clean",
+    "rss_data": {
+      "title": "What's New",
+      "description": "The latest in-depth coverage covering the intersection of technology and culture will help you make sense of a world in constant transformation. Join us as we explore the ways technology is changing our lives.",
+      "link": "https://play.prx.org/listen?uf=https%3A%2F%2Fpublicfeeds.net%2Ff%2F8178%2Fwhats-new",
+      "language": "en",
+      "author": "WIRED",
+      "image_url": "https://megaphone-images.spotifycdn.com/podcasts/8e0bd5fe-6b65-11f1-8905-5b93d1eddd50/image/83f548126286913b5f1ba691e1a7ad8c.jpg?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "categories": [
+        "News",
+        "Tech News",
+        "Technology"
+      ],
+      "copyright": "",
+      "last_updated": "",
+      "episode_count": 2557,
+      "episodes": [
+        {
+          "title": "From The Big Story: The Delirious, Violent, Impossible True Story of the Zizians",
+          "description": "To hear stories three days earlier, listen on The Big Story: ⁠⁠⁠⁠http://swap.fm/l/wi-bigstorypod-feeddrop\n\n\n\nA handful of gifted young tech people set out to save the world. For years, WIRED has been tracking each twist and turn of their alleged descent into mayhem and death.\n\n\n\nWritten by Evan Ratliff.  Originally published on February 21st 2025.\n\n\n\nFor more of the most ambitious, future-defining stories from our favorite human writers, subscribe to The Big Story newsletter: https://www.wired.com/newsletter/the-big-story\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+          "link": "",
+          "published": "Mon, 14 Dec 2026 10:00:00 -0000",
+          "published_parsed": "2026-12-14T10:00:00",
+          "guid": "8a32043e-f50e-11f1-8a13-373407e9511c",
+          "duration": "6475",
+          "enclosure": {
+            "url": "https://traffic.megaphone.fm/CNE1407238270.mp3",
+            "type": "audio/mpeg",
+            "length": "0"
+          },
+          "season": null,
+          "episode_number": null,
+          "episode_type": "full",
+          "explicit": "no"
+        },
+        {
+          "title": "From The Big Story: Inside the Chinese City Where Furniture Dupes Are Made",
+          "description": "To hear stories three days earlier, listen on The Big Story: ⁠⁠⁠⁠http://swap.fm/l/wi-bigstorypod-feeddrop\n\n\n\nAcross social media, influencers share the fake luxury pieces they got directly from China—for one-tenth the price. Here’s where that viral sofa came from.\n\n\n\nWritten by Zeyi Yang.  Originally published on November 24th 2026.\n\n\n\nFor more of the most ambitious, future-defining stories from our favorite human writers, subscribe to The Big Story newsletter: https://www.wired.com/newsletter/the-big-story\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+          "link": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+          "published": "Sat, 12 Dec 2026 10:00:00 -0000",
+          "published_parsed": "2026-12-12T10:00:00",
+          "guid": "2a558d6a-f36f-11f1-afa7-db69f7f0761e",
+          "duration": "2042",
+          "enclosure": {
+            "url": "https://traffic.megaphone.fm/CNE3628426330.mp3",
+            "type": "audio/mpeg",
+            "length": "0"
+          },
+          "season": null,
+          "episode_number": null,
+          "episode_type": "full",
+          "explicit": "no"
+        }
+      ]
+    },
+    "total_episodes": 2557,
+    "episodes": [
+      {
+        "title": "From The Big Story: The Delirious, Violent, Impossible True Story of the Zizians",
+        "description": "To hear stories three days earlier, listen on The Big Story: ⁠⁠⁠⁠http://swap.fm/l/wi-bigstorypod-feeddrop\n\n\n\nA handful of gifted young tech people set out to save the world. For years, WIRED has been tracking each twist and turn of their alleged descent into mayhem and death.\n\n\n\nWritten by Evan Ratliff.  Originally published on February 21st 2025.\n\n\n\nFor more of the most ambitious, future-defining stories from our favorite human writers, subscribe to The Big Story newsletter: https://www.wired.com/newsletter/the-big-story\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "link": "",
+        "published": "Mon, 14 Dec 2026 10:00:00 -0000",
+        "published_parsed": "2026-12-14T10:00:00",
+        "guid": "8a32043e-f50e-11f1-8a13-373407e9511c",
+        "duration": "6475",
+        "enclosure": {
+          "url": "https://traffic.megaphone.fm/CNE1407238270.mp3",
+          "type": "audio/mpeg",
+          "length": "0"
+        },
+        "season": null,
+        "episode_number": null,
+        "episode_type": "full",
+        "explicit": "no"
+      },
+      {
+        "title": "From The Big Story: Inside the Chinese City Where Furniture Dupes Are Made",
+        "description": "To hear stories three days earlier, listen on The Big Story: ⁠⁠⁠⁠http://swap.fm/l/wi-bigstorypod-feeddrop\n\n\n\nAcross social media, influencers share the fake luxury pieces they got directly from China—for one-tenth the price. Here’s where that viral sofa came from.\n\n\n\nWritten by Zeyi Yang.  Originally published on November 24th 2026.\n\n\n\nFor more of the most ambitious, future-defining stories from our favorite human writers, subscribe to The Big Story newsletter: https://www.wired.com/newsletter/the-big-story\nLearn more about your ad choices. Visit podcastchoices.com/adchoices",
+        "link": "https://www.wired.com/story/foshan-china-dupes-furniture/",
+        "published": "Sat, 12 Dec 2026 10:00:00 -0000",
+        "published_parsed": "2026-12-12T10:00:00",
+        "guid": "2a558d6a-f36f-11f1-afa7-db69f7f0761e",
+        "duration": "2042",
+        "enclosure": {
+          "url": "https://traffic.megaphone.fm/CNE3628426330.mp3",
+          "type": "audio/mpeg",
+          "length": "0"
+        },
+        "season": null,
+        "episode_number": null,
+        "episode_type": "full",
+        "explicit": "no"
+      }
+    ]
+  }
+]

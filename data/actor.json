@@ -1,0 +1,32 @@
+{
+  "actor": "benthepythondev/podcast-intelligence-aggregator",
+  "actor_id": "p1OJeuWiGH4VjG0cy",
+  "name": "podcast-intelligence-aggregator",
+  "title": "🎙️ Podcast Intelligence Aggregator - iTunes & RSS",
+  "description": "Extract comprehensive podcast data from iTunes/Apple Podcasts and RSS feeds. Perfect for podcast networks, advertisers, market research, and business intelligence. Search by keywords, lookup by ID, or parse direct RSS feeds. Get episodes, metadata, analytics, and more.",
+  "categories": [
+    "DEVELOPER_TOOLS",
+    "OTHER",
+    "NEWS"
+  ],
+  "store_url": "https://apify.com/benthepythondev/podcast-intelligence-aggregator",
+  "markdown_url": "https://apify.com/benthepythondev/podcast-intelligence-aggregator.md",
+  "mcp_url": "https://mcp.apify.com/?tools=benthepythondev/podcast-intelligence-aggregator",
+  "pricing_events": [
+    {
+      "event": "apify-actor-start",
+      "price_usd": 5e-05,
+      "title": "Actor Start"
+    },
+    {
+      "event": "apify-default-dataset-item",
+      "price_usd": 0.03,
+      "title": "result"
+    }
+  ],
+  "stats": {
+    "total_runs": 6810,
+    "total_users": 61
+  },
+  "generated_from": "https://api.apify.com/v2/acts/benthepythondev~podcast-intelligence-aggregator"
+}
